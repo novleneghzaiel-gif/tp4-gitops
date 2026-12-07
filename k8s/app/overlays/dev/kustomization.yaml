@@ -6,7 +6,7 @@ resources:
 # --- Valeurs à modifier dans Git pour les démos ---
 replicas:
   - name: tp4-app
-    count: 2
+    count: 4
 images:
   - name: ghcr.io/novlene/tp4-app
     newTag: v1
