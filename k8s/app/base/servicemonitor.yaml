@@ -1,0 +1,14 @@
+apiVersion: monitoring.coreos.com/v1
+kind: ServiceMonitor
+metadata:
+  name: tp4-app
+  labels:
+    app: tp4-app
+spec:
+  selector:
+    matchLabels:
+      app: tp4-app
+  endpoints:
+    - port: http
+      path: /metrics
+      interval: 15s
